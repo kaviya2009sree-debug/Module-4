@@ -24,6 +24,7 @@ obj = cse()
 print("Area of the circle:", obj.mech(r))
 ```
 ## Output
+<img width="437" height="67" alt="image" src="https://github.com/user-attachments/assets/4851b30f-903d-4af2-a449-d7f4284b23f0" />
 
 ## Result
 Thus, the Python program to calculate the area of a circle using a class and method was written and executed successfully.
