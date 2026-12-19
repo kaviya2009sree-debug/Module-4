@@ -13,6 +13,9 @@ To write a Python program that counts the number of lines in a text file `story.
 
 ## 🧾 Program
 ```
+with open("story.txt", "w") as f:
+    f.write("The sun rose early.\nBirds were singing.\nTall trees swayed.\nA cool breeze blew.\nThe day began.\n")
+
 count = 0
 
 with open("story.txt", "r") as f:
@@ -22,6 +25,8 @@ with open("story.txt", "r") as f:
 
 print("Number of lines not starting with 'T':", count)
 ```
+
+
 
 ## Output
 
