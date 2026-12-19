@@ -44,6 +44,7 @@ print("Sorted by keys:", sorted_by_keys)
 print("Sorted by values:", sorted_by_values)
 ```
 ## Sample Output
+<img width="901" height="195" alt="image" src="https://github.com/user-attachments/assets/356eb31d-c648-4d25-ac76-6985caf79e66" />
 
 ## Result
 Thus, the Python program to sort a dictionary by keys and values was written and executed successfully.
